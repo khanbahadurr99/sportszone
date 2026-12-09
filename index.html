@@ -71,19 +71,29 @@ const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&
 function statusGroup(m){
  const s=(m.status||'').toUpperCase();
  if(['LIVE','IN_PLAY','PAUSED','1H','2H','HT','ET','P','INT'].includes(s)) return 'live';
- if(['FINISHED','FT','AET','PEN'].includes(s)) return 'finished';
+ if(['FINISHED','FT','AET','PEN','CANCELLED','POSTPONED','SUSPENDED','AWARDED'].includes(s)) return 'finished';
  return 'upcoming';
 }
 function renderMatches(){
  const list=document.getElementById('matchList');
  const filtered=allMatches.filter(m=>activeFilter==='all'||statusGroup(m)===activeFilter);
+ // All Matches order: Upcoming first, then Live, then Finished.
+ // Upcoming/Live are ordered by earliest kickoff; Finished by most recent kickoff.
+ const priority={upcoming:0,live:1,finished:2};
+ filtered.sort((a,b)=>{
+  const groupA=statusGroup(a), groupB=statusGroup(b);
+  if(priority[groupA]!==priority[groupB]) return priority[groupA]-priority[groupB];
+  const timeA=Date.parse(a.utcDate)||0;
+  const timeB=Date.parse(b.utcDate)||0;
+  return groupA==='finished' ? timeB-timeA : timeA-timeB;
+ });
  if(!filtered.length){list.innerHTML='<div class="notice">No matches found for this filter.</div>';return;}
  list.innerHTML=filtered.map(m=>{
   const state=statusGroup(m), home=m.homeTeam||{}, away=m.awayTeam||{}, score=m.score||{};
   const hs=score.fullTime?.home, as=score.fullTime?.away;
   const hasScore=hs!==null&&hs!==undefined&&as!==null&&as!==undefined;
   const middle=hasScore?`${hs} - ${as}`:new Date(m.utcDate).toLocaleTimeString([], {hour:'2-digit',minute:'2-digit',timeZone:'Asia/Dhaka'});
-  const label=state==='live'?(m.minute?`● LIVE · ${m.minute}'`:'● LIVE'):state==='finished'?'FULL TIME':new Date(m.utcDate).toLocaleDateString([], {day:'numeric',month:'short',timeZone:'Asia/Dhaka'})+' · UPCOMING';
+  const label=state==='live'?(m.minute?`● LIVE · ${m.minute}'`:'● LIVE'):state==='finished'?(String(m.status||'').toUpperCase()==='CANCELLED'?'CANCELLED':String(m.status||'').toUpperCase()==='POSTPONED'?'POSTPONED':'FULL TIME'):new Date(m.utcDate).toLocaleDateString([], {day:'numeric',month:'short',timeZone:'Asia/Dhaka'})+' · UPCOMING';
   const league=m.competition?.name||m.competitionName||'Football';
   return `<article class="match" data-status="${state}"><div class="league">${esc(league)} · ${esc(m.stage||'')}</div><div class="team"><span class="crest">⚽</span><span>${esc(home.name||'Home')}</span></div><div class="score">${esc(middle)}<small class="${state==='live'?'live':state==='upcoming'?'upcoming':''}">${esc(label)}</small></div><div class="team right"><span>${esc(away.name||'Away')}</span><span class="crest">⚽</span></div></article>`;
  }).join('');
