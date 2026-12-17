@@ -1,6 +1,6 @@
 {
   "source": "Football-data.org",
-  "updatedAt": "2026-12-17T02:54:49.546715+00:00",
+  "updatedAt": "2026-12-17T08:59:38.255477+00:00",
   "dateFrom": "2026-12-16",
   "dateTo": "2026-12-24",
   "matches": [
@@ -159,28 +159,6 @@
       }
     },
     {
-      "id": 562022,
-      "utcDate": "2026-12-19T12:30:00Z",
-      "status": "SCHEDULED",
-      "minute": null,
-      "stage": "REGULAR_SEASON",
-      "competition": {
-        "name": "Championship"
-      },
-      "homeTeam": {
-        "name": "Birmingham City FC"
-      },
-      "awayTeam": {
-        "name": "West Ham United FC"
-      },
-      "score": {
-        "fullTime": {
-          "home": null,
-          "away": null
-        }
-      }
-    },
-    {
       "id": 562014,
       "utcDate": "2026-12-19T12:30:00Z",
       "status": "SCHEDULED",
@@ -247,6 +225,28 @@
       }
     },
     {
+      "id": 562022,
+      "utcDate": "2026-12-19T12:30:00Z",
+      "status": "SCHEDULED",
+      "minute": null,
+      "stage": "REGULAR_SEASON",
+      "competition": {
+        "name": "Championship"
+      },
+      "homeTeam": {
+        "name": "Birmingham City FC"
+      },
+      "awayTeam": {
+        "name": "West Ham United FC"
+      },
+      "score": {
+        "fullTime": {
+          "home": null,
+          "away": null
+        }
+      }
+    },
+    {
       "id": 564797,
       "utcDate": "2026-12-19T13:00:00Z",
       "status": "TIMED",
@@ -282,28 +282,6 @@
       },
       "awayTeam": {
         "name": "Parma Calcio 1913"
-      },
-      "score": {
-        "fullTime": {
-          "home": null,
-          "away": null
-        }
-      }
-    },
-    {
-      "id": 565901,
-      "utcDate": "2026-12-19T14:30:00Z",
-      "status": "TIMED",
-      "minute": null,
-      "stage": "REGULAR_SEASON",
-      "competition": {
-        "name": "Bundesliga"
-      },
-      "homeTeam": {
-        "name": "FC Augsburg"
-      },
-      "awayTeam": {
-        "name": "SC Paderborn 07"
       },
       "score": {
         "fullTime": {
@@ -357,6 +335,28 @@
       }
     },
     {
+      "id": 565901,
+      "utcDate": "2026-12-19T14:30:00Z",
+      "status": "TIMED",
+      "minute": null,
+      "stage": "REGULAR_SEASON",
+      "competition": {
+        "name": "Bundesliga"
+      },
+      "homeTeam": {
+        "name": "FC Augsburg"
+      },
+      "awayTeam": {
+        "name": "SC Paderborn 07"
+      },
+      "score": {
+        "fullTime": {
+          "home": null,
+          "away": null
+        }
+      }
+    },
+    {
       "id": 565896,
       "utcDate": "2026-12-19T14:30:00Z",
       "status": "TIMED",
@@ -370,28 +370,6 @@
       },
       "awayTeam": {
         "name": "Eintracht Frankfurt"
-      },
-      "score": {
-        "fullTime": {
-          "home": null,
-          "away": null
-        }
-      }
-    },
-    {
-      "id": 562017,
-      "utcDate": "2026-12-19T15:00:00Z",
-      "status": "SCHEDULED",
-      "minute": null,
-      "stage": "REGULAR_SEASON",
-      "competition": {
-        "name": "Championship"
-      },
-      "homeTeam": {
-        "name": "Burnley FC"
-      },
-      "awayTeam": {
-        "name": "Stoke City FC"
       },
       "score": {
         "fullTime": {
@@ -458,6 +436,28 @@
       },
       "awayTeam": {
         "name": "Wolverhampton Wanderers FC"
+      },
+      "score": {
+        "fullTime": {
+          "home": null,
+          "away": null
+        }
+      }
+    },
+    {
+      "id": 562017,
+      "utcDate": "2026-12-19T15:00:00Z",
+      "status": "SCHEDULED",
+      "minute": null,
+      "stage": "REGULAR_SEASON",
+      "competition": {
+        "name": "Championship"
+      },
+      "homeTeam": {
+        "name": "Burnley FC"
+      },
+      "awayTeam": {
+        "name": "Stoke City FC"
       },
       "score": {
         "fullTime": {
@@ -1413,28 +1413,6 @@
       }
     },
     {
-      "id": 564788,
-      "utcDate": "2026-12-21T20:00:00Z",
-      "status": "TIMED",
-      "minute": null,
-      "stage": "REGULAR_SEASON",
-      "competition": {
-        "name": "Primera Division"
-      },
-      "homeTeam": {
-        "name": "Athletic Club"
-      },
-      "awayTeam": {
-        "name": "Real Betis Balompié"
-      },
-      "score": {
-        "fullTime": {
-          "home": null,
-          "away": null
-        }
-      }
-    },
-    {
       "id": 560701,
       "utcDate": "2026-12-21T20:00:00Z",
       "status": "TIMED",
@@ -1448,6 +1426,28 @@
       },
       "awayTeam": {
         "name": "Aston Villa FC"
+      },
+      "score": {
+        "fullTime": {
+          "home": null,
+          "away": null
+        }
+      }
+    },
+    {
+      "id": 564788,
+      "utcDate": "2026-12-21T20:00:00Z",
+      "status": "TIMED",
+      "minute": null,
+      "stage": "REGULAR_SEASON",
+      "competition": {
+        "name": "Primera Division"
+      },
+      "homeTeam": {
+        "name": "Athletic Club"
+      },
+      "awayTeam": {
+        "name": "Real Betis Balompié"
       },
       "score": {
         "fullTime": {
