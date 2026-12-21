@@ -1,6 +1,6 @@
 {
   "source": "Football-data.org",
-  "updatedAt": "2026-12-21T01:40:57.252797+00:00",
+  "updatedAt": "2026-12-21T07:59:59.802468+00:00",
   "dateFrom": "2026-12-20",
   "dateTo": "2026-12-28",
   "matches": [
@@ -115,28 +115,6 @@
       }
     },
     {
-      "id": 560694,
-      "utcDate": "2026-12-20T14:00:00Z",
-      "status": "FINISHED",
-      "minute": null,
-      "stage": "REGULAR_SEASON",
-      "competition": {
-        "name": "Premier League"
-      },
-      "homeTeam": {
-        "name": "Nottingham Forest FC"
-      },
-      "awayTeam": {
-        "name": "Everton FC"
-      },
-      "score": {
-        "fullTime": {
-          "home": 2,
-          "away": 1
-        }
-      }
-    },
-    {
       "id": 558488,
       "utcDate": "2026-12-20T14:00:00Z",
       "status": "FINISHED",
@@ -155,6 +133,28 @@
         "fullTime": {
           "home": 1,
           "away": 2
+        }
+      }
+    },
+    {
+      "id": 560694,
+      "utcDate": "2026-12-20T14:00:00Z",
+      "status": "FINISHED",
+      "minute": null,
+      "stage": "REGULAR_SEASON",
+      "competition": {
+        "name": "Premier League"
+      },
+      "homeTeam": {
+        "name": "Nottingham Forest FC"
+      },
+      "awayTeam": {
+        "name": "Everton FC"
+      },
+      "score": {
+        "fullTime": {
+          "home": 2,
+          "away": 1
         }
       }
     },
@@ -687,28 +687,6 @@
       }
     },
     {
-      "id": 560702,
-      "utcDate": "2026-12-26T12:30:00Z",
-      "status": "TIMED",
-      "minute": null,
-      "stage": "REGULAR_SEASON",
-      "competition": {
-        "name": "Premier League"
-      },
-      "homeTeam": {
-        "name": "Aston Villa FC"
-      },
-      "awayTeam": {
-        "name": "Leeds United FC"
-      },
-      "score": {
-        "fullTime": {
-          "home": null,
-          "away": null
-        }
-      }
-    },
-    {
       "id": 562025,
       "utcDate": "2026-12-26T12:30:00Z",
       "status": "SCHEDULED",
@@ -722,6 +700,28 @@
       },
       "awayTeam": {
         "name": "Burnley FC"
+      },
+      "score": {
+        "fullTime": {
+          "home": null,
+          "away": null
+        }
+      }
+    },
+    {
+      "id": 560702,
+      "utcDate": "2026-12-26T12:30:00Z",
+      "status": "TIMED",
+      "minute": null,
+      "stage": "REGULAR_SEASON",
+      "competition": {
+        "name": "Premier League"
+      },
+      "homeTeam": {
+        "name": "Aston Villa FC"
+      },
+      "awayTeam": {
+        "name": "Leeds United FC"
       },
       "score": {
         "fullTime": {
@@ -885,6 +885,28 @@
       }
     },
     {
+      "id": 560711,
+      "utcDate": "2026-12-26T15:00:00Z",
+      "status": "TIMED",
+      "minute": null,
+      "stage": "REGULAR_SEASON",
+      "competition": {
+        "name": "Premier League"
+      },
+      "homeTeam": {
+        "name": "Ipswich Town FC"
+      },
+      "awayTeam": {
+        "name": "Brentford FC"
+      },
+      "score": {
+        "fullTime": {
+          "home": null,
+          "away": null
+        }
+      }
+    },
+    {
       "id": 562030,
       "utcDate": "2026-12-26T15:00:00Z",
       "status": "SCHEDULED",
@@ -1030,28 +1052,6 @@
       },
       "awayTeam": {
         "name": "West Bromwich Albion FC"
-      },
-      "score": {
-        "fullTime": {
-          "home": null,
-          "away": null
-        }
-      }
-    },
-    {
-      "id": 560711,
-      "utcDate": "2026-12-26T15:00:00Z",
-      "status": "TIMED",
-      "minute": null,
-      "stage": "REGULAR_SEASON",
-      "competition": {
-        "name": "Premier League"
-      },
-      "homeTeam": {
-        "name": "Ipswich Town FC"
-      },
-      "awayTeam": {
-        "name": "Brentford FC"
       },
       "score": {
         "fullTime": {
