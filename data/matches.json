@@ -1,6 +1,6 @@
 {
   "source": "Football-data.org",
-  "updatedAt": "2026-12-24T03:31:08.664211+00:00",
+  "updatedAt": "2026-12-24T11:01:48.799599+00:00",
   "dateFrom": "2026-12-23",
   "dateTo": "2026-12-31",
   "matches": [
@@ -62,28 +62,6 @@
       },
       "awayTeam": {
         "name": "Burnley FC"
-      },
-      "score": {
-        "fullTime": {
-          "home": null,
-          "away": null
-        }
-      }
-    },
-    {
-      "id": 562030,
-      "utcDate": "2026-12-26T15:00:00Z",
-      "status": "SCHEDULED",
-      "minute": null,
-      "stage": "REGULAR_SEASON",
-      "competition": {
-        "name": "Championship"
-      },
-      "homeTeam": {
-        "name": "Wolverhampton Wanderers FC"
-      },
-      "awayTeam": {
-        "name": "Swansea City AFC"
       },
       "score": {
         "fullTime": {
@@ -203,29 +181,7 @@
       }
     },
     {
-      "id": 560705,
-      "utcDate": "2026-12-26T15:00:00Z",
-      "status": "TIMED",
-      "minute": null,
-      "stage": "REGULAR_SEASON",
-      "competition": {
-        "name": "Premier League"
-      },
-      "homeTeam": {
-        "name": "Everton FC"
-      },
-      "awayTeam": {
-        "name": "Sunderland AFC"
-      },
-      "score": {
-        "fullTime": {
-          "home": null,
-          "away": null
-        }
-      }
-    },
-    {
-      "id": 562035,
+      "id": 562030,
       "utcDate": "2026-12-26T15:00:00Z",
       "status": "SCHEDULED",
       "minute": null,
@@ -234,10 +190,10 @@
         "name": "Championship"
       },
       "homeTeam": {
-        "name": "Preston North End FC"
+        "name": "Wolverhampton Wanderers FC"
       },
       "awayTeam": {
-        "name": "Derby County FC"
+        "name": "Swansea City AFC"
       },
       "score": {
         "fullTime": {
@@ -370,6 +326,50 @@
       },
       "awayTeam": {
         "name": "Norwich City FC"
+      },
+      "score": {
+        "fullTime": {
+          "home": null,
+          "away": null
+        }
+      }
+    },
+    {
+      "id": 560705,
+      "utcDate": "2026-12-26T15:00:00Z",
+      "status": "TIMED",
+      "minute": null,
+      "stage": "REGULAR_SEASON",
+      "competition": {
+        "name": "Premier League"
+      },
+      "homeTeam": {
+        "name": "Everton FC"
+      },
+      "awayTeam": {
+        "name": "Sunderland AFC"
+      },
+      "score": {
+        "fullTime": {
+          "home": null,
+          "away": null
+        }
+      }
+    },
+    {
+      "id": 562035,
+      "utcDate": "2026-12-26T15:00:00Z",
+      "status": "SCHEDULED",
+      "minute": null,
+      "stage": "REGULAR_SEASON",
+      "competition": {
+        "name": "Championship"
+      },
+      "homeTeam": {
+        "name": "Preston North End FC"
+      },
+      "awayTeam": {
+        "name": "Derby County FC"
       },
       "score": {
         "fullTime": {
@@ -665,28 +665,6 @@
       }
     },
     {
-      "id": 562040,
-      "utcDate": "2026-12-29T19:45:00Z",
-      "status": "SCHEDULED",
-      "minute": null,
-      "stage": "REGULAR_SEASON",
-      "competition": {
-        "name": "Championship"
-      },
-      "homeTeam": {
-        "name": "Watford FC"
-      },
-      "awayTeam": {
-        "name": "Wolverhampton Wanderers FC"
-      },
-      "score": {
-        "fullTime": {
-          "home": null,
-          "away": null
-        }
-      }
-    },
-    {
       "id": 562046,
       "utcDate": "2026-12-29T19:45:00Z",
       "status": "SCHEDULED",
@@ -766,6 +744,28 @@
       },
       "awayTeam": {
         "name": "Portsmouth FC"
+      },
+      "score": {
+        "fullTime": {
+          "home": null,
+          "away": null
+        }
+      }
+    },
+    {
+      "id": 562040,
+      "utcDate": "2026-12-29T19:45:00Z",
+      "status": "SCHEDULED",
+      "minute": null,
+      "stage": "REGULAR_SEASON",
+      "competition": {
+        "name": "Championship"
+      },
+      "homeTeam": {
+        "name": "Watford FC"
+      },
+      "awayTeam": {
+        "name": "Wolverhampton Wanderers FC"
       },
       "score": {
         "fullTime": {
@@ -973,28 +973,6 @@
       }
     },
     {
-      "id": 560715,
-      "utcDate": "2026-12-30T19:30:00Z",
-      "status": "TIMED",
-      "minute": null,
-      "stage": "REGULAR_SEASON",
-      "competition": {
-        "name": "Premier League"
-      },
-      "homeTeam": {
-        "name": "Newcastle United FC"
-      },
-      "awayTeam": {
-        "name": "Nottingham Forest FC"
-      },
-      "score": {
-        "fullTime": {
-          "home": null,
-          "away": null
-        }
-      }
-    },
-    {
       "id": 560721,
       "utcDate": "2026-12-30T19:30:00Z",
       "status": "TIMED",
@@ -1052,6 +1030,28 @@
       },
       "awayTeam": {
         "name": "Brentford FC"
+      },
+      "score": {
+        "fullTime": {
+          "home": null,
+          "away": null
+        }
+      }
+    },
+    {
+      "id": 560715,
+      "utcDate": "2026-12-30T19:30:00Z",
+      "status": "TIMED",
+      "minute": null,
+      "stage": "REGULAR_SEASON",
+      "competition": {
+        "name": "Premier League"
+      },
+      "homeTeam": {
+        "name": "Newcastle United FC"
+      },
+      "awayTeam": {
+        "name": "Nottingham Forest FC"
       },
       "score": {
         "fullTime": {
