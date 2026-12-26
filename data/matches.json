@@ -1,13 +1,13 @@
 {
   "source": "Football-data.org",
-  "updatedAt": "2026-12-26T19:10:56.906812+00:00",
+  "updatedAt": "2026-12-26T22:53:55.808728+00:00",
   "dateFrom": "2026-12-25",
   "dateTo": "2027-01-02",
   "matches": [
     {
       "id": 562025,
       "utcDate": "2026-12-26T12:30:00Z",
-      "status": "FINISHED",
+      "status": "SCHEDULED",
       "minute": null,
       "stage": "REGULAR_SEASON",
       "competition": {
@@ -21,15 +21,15 @@
       },
       "score": {
         "fullTime": {
-          "home": 2,
-          "away": 1
+          "home": null,
+          "away": null
         }
       }
     },
     {
       "id": 562026,
       "utcDate": "2026-12-26T12:30:00Z",
-      "status": "FINISHED",
+      "status": "SCHEDULED",
       "minute": null,
       "stage": "REGULAR_SEASON",
       "competition": {
@@ -43,15 +43,15 @@
       },
       "score": {
         "fullTime": {
-          "home": 1,
-          "away": 0
+          "home": null,
+          "away": null
         }
       }
     },
     {
       "id": 560702,
       "utcDate": "2026-12-26T12:30:00Z",
-      "status": "FINISHED",
+      "status": "TIMED",
       "minute": null,
       "stage": "REGULAR_SEASON",
       "competition": {
@@ -65,15 +65,15 @@
       },
       "score": {
         "fullTime": {
-          "home": 2,
-          "away": 0
+          "home": null,
+          "away": null
         }
       }
     },
     {
       "id": 562035,
       "utcDate": "2026-12-26T15:00:00Z",
-      "status": "FINISHED",
+      "status": "SCHEDULED",
       "minute": null,
       "stage": "REGULAR_SEASON",
       "competition": {
@@ -87,15 +87,15 @@
       },
       "score": {
         "fullTime": {
-          "home": 1,
-          "away": 1
+          "home": null,
+          "away": null
         }
       }
     },
     {
       "id": 562031,
       "utcDate": "2026-12-26T15:00:00Z",
-      "status": "FINISHED",
+      "status": "SCHEDULED",
       "minute": null,
       "stage": "REGULAR_SEASON",
       "competition": {
@@ -109,15 +109,15 @@
       },
       "score": {
         "fullTime": {
-          "home": 1,
-          "away": 1
+          "home": null,
+          "away": null
         }
       }
     },
     {
       "id": 560709,
       "utcDate": "2026-12-26T15:00:00Z",
-      "status": "FINISHED",
+      "status": "TIMED",
       "minute": null,
       "stage": "REGULAR_SEASON",
       "competition": {
@@ -131,15 +131,15 @@
       },
       "score": {
         "fullTime": {
-          "home": 1,
-          "away": 0
+          "home": null,
+          "away": null
         }
       }
     },
     {
       "id": 562027,
       "utcDate": "2026-12-26T15:00:00Z",
-      "status": "FINISHED",
+      "status": "SCHEDULED",
       "minute": null,
       "stage": "REGULAR_SEASON",
       "competition": {
@@ -153,15 +153,15 @@
       },
       "score": {
         "fullTime": {
-          "home": 4,
-          "away": 4
+          "home": null,
+          "away": null
         }
       }
     },
     {
       "id": 560705,
       "utcDate": "2026-12-26T15:00:00Z",
-      "status": "FINISHED",
+      "status": "TIMED",
       "minute": null,
       "stage": "REGULAR_SEASON",
       "competition": {
@@ -175,15 +175,15 @@
       },
       "score": {
         "fullTime": {
-          "home": 0,
-          "away": 2
+          "home": null,
+          "away": null
         }
       }
     },
     {
       "id": 562033,
       "utcDate": "2026-12-26T15:00:00Z",
-      "status": "FINISHED",
+      "status": "SCHEDULED",
       "minute": null,
       "stage": "REGULAR_SEASON",
       "competition": {
@@ -197,15 +197,15 @@
       },
       "score": {
         "fullTime": {
-          "home": 0,
-          "away": 1
+          "home": null,
+          "away": null
         }
       }
     },
     {
       "id": 560711,
       "utcDate": "2026-12-26T15:00:00Z",
-      "status": "FINISHED",
+      "status": "TIMED",
       "minute": null,
       "stage": "REGULAR_SEASON",
       "competition": {
@@ -219,15 +219,15 @@
       },
       "score": {
         "fullTime": {
-          "home": 0,
-          "away": 0
+          "home": null,
+          "away": null
         }
       }
     },
     {
       "id": 562029,
       "utcDate": "2026-12-26T15:00:00Z",
-      "status": "FINISHED",
+      "status": "SCHEDULED",
       "minute": null,
       "stage": "REGULAR_SEASON",
       "competition": {
@@ -241,15 +241,15 @@
       },
       "score": {
         "fullTime": {
-          "home": 1,
-          "away": 1
+          "home": null,
+          "away": null
         }
       }
     },
     {
       "id": 562030,
       "utcDate": "2026-12-26T15:00:00Z",
-      "status": "FINISHED",
+      "status": "SCHEDULED",
       "minute": null,
       "stage": "REGULAR_SEASON",
       "competition": {
@@ -263,15 +263,15 @@
       },
       "score": {
         "fullTime": {
-          "home": 2,
-          "away": 2
+          "home": null,
+          "away": null
         }
       }
     },
     {
       "id": 560708,
       "utcDate": "2026-12-26T15:00:00Z",
-      "status": "FINISHED",
+      "status": "TIMED",
       "minute": null,
       "stage": "REGULAR_SEASON",
       "competition": {
@@ -285,15 +285,15 @@
       },
       "score": {
         "fullTime": {
-          "home": 0,
-          "away": 4
+          "home": null,
+          "away": null
         }
       }
     },
     {
       "id": 562036,
       "utcDate": "2026-12-26T15:00:00Z",
-      "status": "FINISHED",
+      "status": "SCHEDULED",
       "minute": null,
       "stage": "REGULAR_SEASON",
       "competition": {
@@ -307,15 +307,15 @@
       },
       "score": {
         "fullTime": {
-          "home": 2,
-          "away": 1
+          "home": null,
+          "away": null
         }
       }
     },
     {
       "id": 562032,
       "utcDate": "2026-12-26T15:00:00Z",
-      "status": "FINISHED",
+      "status": "SCHEDULED",
       "minute": null,
       "stage": "REGULAR_SEASON",
       "competition": {
@@ -329,15 +329,15 @@
       },
       "score": {
         "fullTime": {
-          "home": 1,
-          "away": 2
+          "home": null,
+          "away": null
         }
       }
     },
     {
       "id": 562028,
       "utcDate": "2026-12-26T15:00:00Z",
-      "status": "FINISHED",
+      "status": "SCHEDULED",
       "minute": null,
       "stage": "REGULAR_SEASON",
       "competition": {
@@ -351,15 +351,15 @@
       },
       "score": {
         "fullTime": {
-          "home": 0,
-          "away": 2
+          "home": null,
+          "away": null
         }
       }
     },
     {
       "id": 562034,
       "utcDate": "2026-12-26T15:00:00Z",
-      "status": "FINISHED",
+      "status": "SCHEDULED",
       "minute": null,
       "stage": "REGULAR_SEASON",
       "competition": {
@@ -373,15 +373,15 @@
       },
       "score": {
         "fullTime": {
-          "home": 0,
-          "away": 0
+          "home": null,
+          "away": null
         }
       }
     },
     {
       "id": 560710,
       "utcDate": "2026-12-26T17:30:00Z",
-      "status": "IN_PLAY",
+      "status": "TIMED",
       "minute": null,
       "stage": "REGULAR_SEASON",
       "competition": {
@@ -395,8 +395,8 @@
       },
       "score": {
         "fullTime": {
-          "home": 1,
-          "away": 1
+          "home": null,
+          "away": null
         }
       }
     },
@@ -665,6 +665,28 @@
       }
     },
     {
+      "id": 562039,
+      "utcDate": "2026-12-29T19:45:00Z",
+      "status": "SCHEDULED",
+      "minute": null,
+      "stage": "REGULAR_SEASON",
+      "competition": {
+        "name": "Championship"
+      },
+      "homeTeam": {
+        "name": "Swansea City AFC"
+      },
+      "awayTeam": {
+        "name": "Queens Park Rangers FC"
+      },
+      "score": {
+        "fullTime": {
+          "home": null,
+          "away": null
+        }
+      }
+    },
+    {
       "id": 562037,
       "utcDate": "2026-12-29T19:45:00Z",
       "status": "SCHEDULED",
@@ -722,28 +744,6 @@
       },
       "awayTeam": {
         "name": "Lincoln City FC"
-      },
-      "score": {
-        "fullTime": {
-          "home": null,
-          "away": null
-        }
-      }
-    },
-    {
-      "id": 562039,
-      "utcDate": "2026-12-29T19:45:00Z",
-      "status": "SCHEDULED",
-      "minute": null,
-      "stage": "REGULAR_SEASON",
-      "competition": {
-        "name": "Championship"
-      },
-      "homeTeam": {
-        "name": "Swansea City AFC"
-      },
-      "awayTeam": {
-        "name": "Queens Park Rangers FC"
       },
       "score": {
         "fullTime": {
@@ -951,6 +951,28 @@
       }
     },
     {
+      "id": 560717,
+      "utcDate": "2026-12-30T19:30:00Z",
+      "status": "TIMED",
+      "minute": null,
+      "stage": "REGULAR_SEASON",
+      "competition": {
+        "name": "Premier League"
+      },
+      "homeTeam": {
+        "name": "Manchester United FC"
+      },
+      "awayTeam": {
+        "name": "Sunderland AFC"
+      },
+      "score": {
+        "fullTime": {
+          "home": null,
+          "away": null
+        }
+      }
+    },
+    {
       "id": 560713,
       "utcDate": "2026-12-30T19:30:00Z",
       "status": "TIMED",
@@ -1008,28 +1030,6 @@
       },
       "awayTeam": {
         "name": "AFC Bournemouth"
-      },
-      "score": {
-        "fullTime": {
-          "home": null,
-          "away": null
-        }
-      }
-    },
-    {
-      "id": 560717,
-      "utcDate": "2026-12-30T19:30:00Z",
-      "status": "TIMED",
-      "minute": null,
-      "stage": "REGULAR_SEASON",
-      "competition": {
-        "name": "Premier League"
-      },
-      "homeTeam": {
-        "name": "Manchester United FC"
-      },
-      "awayTeam": {
-        "name": "Sunderland AFC"
       },
       "score": {
         "fullTime": {
@@ -1149,6 +1149,28 @@
       }
     },
     {
+      "id": 562049,
+      "utcDate": "2027-01-01T15:00:00Z",
+      "status": "SCHEDULED",
+      "minute": null,
+      "stage": "REGULAR_SEASON",
+      "competition": {
+        "name": "Championship"
+      },
+      "homeTeam": {
+        "name": "Middlesbrough FC"
+      },
+      "awayTeam": {
+        "name": "Preston North End FC"
+      },
+      "score": {
+        "fullTime": {
+          "home": null,
+          "away": null
+        }
+      }
+    },
+    {
       "id": 562055,
       "utcDate": "2027-01-01T15:00:00Z",
       "status": "SCHEDULED",
@@ -1237,7 +1259,7 @@
       }
     },
     {
-      "id": 562049,
+      "id": 562054,
       "utcDate": "2027-01-01T15:00:00Z",
       "status": "SCHEDULED",
       "minute": null,
@@ -1246,10 +1268,10 @@
         "name": "Championship"
       },
       "homeTeam": {
-        "name": "Middlesbrough FC"
+        "name": "Birmingham City FC"
       },
       "awayTeam": {
-        "name": "Preston North End FC"
+        "name": "Portsmouth FC"
       },
       "score": {
         "fullTime": {
@@ -1338,28 +1360,6 @@
       },
       "awayTeam": {
         "name": "Bolton Wanderers FC"
-      },
-      "score": {
-        "fullTime": {
-          "home": null,
-          "away": null
-        }
-      }
-    },
-    {
-      "id": 562054,
-      "utcDate": "2027-01-01T15:00:00Z",
-      "status": "SCHEDULED",
-      "minute": null,
-      "stage": "REGULAR_SEASON",
-      "competition": {
-        "name": "Championship"
-      },
-      "homeTeam": {
-        "name": "Birmingham City FC"
-      },
-      "awayTeam": {
-        "name": "Portsmouth FC"
       },
       "score": {
         "fullTime": {
