@@ -1,6 +1,6 @@
 {
   "source": "Football-data.org",
-  "updatedAt": "2027-01-02T02:58:26.103463+00:00",
+  "updatedAt": "2027-01-02T09:52:24.295770+00:00",
   "dateFrom": "2027-01-01",
   "dateTo": "2027-01-09",
   "matches": [
@@ -687,28 +687,6 @@
       }
     },
     {
-      "id": 559588,
-      "utcDate": "2027-01-02T20:00:00Z",
-      "status": "TIMED",
-      "minute": null,
-      "stage": "REGULAR_SEASON",
-      "competition": {
-        "name": "Ligue 1"
-      },
-      "homeTeam": {
-        "name": "ES Troyes AC"
-      },
-      "awayTeam": {
-        "name": "Stade Rennais FC 1901"
-      },
-      "score": {
-        "fullTime": {
-          "home": null,
-          "away": null
-        }
-      }
-    },
-    {
       "id": 559590,
       "utcDate": "2027-01-02T20:00:00Z",
       "status": "TIMED",
@@ -744,6 +722,28 @@
       },
       "awayTeam": {
         "name": "AJ Auxerre"
+      },
+      "score": {
+        "fullTime": {
+          "home": null,
+          "away": null
+        }
+      }
+    },
+    {
+      "id": 559588,
+      "utcDate": "2027-01-02T20:00:00Z",
+      "status": "TIMED",
+      "minute": null,
+      "stage": "REGULAR_SEASON",
+      "competition": {
+        "name": "Ligue 1"
+      },
+      "homeTeam": {
+        "name": "ES Troyes AC"
+      },
+      "awayTeam": {
+        "name": "Stade Rennais FC 1901"
       },
       "score": {
         "fullTime": {
@@ -951,28 +951,6 @@
       }
     },
     {
-      "id": 559593,
-      "utcDate": "2027-01-03T16:15:00Z",
-      "status": "TIMED",
-      "minute": null,
-      "stage": "REGULAR_SEASON",
-      "competition": {
-        "name": "Ligue 1"
-      },
-      "homeTeam": {
-        "name": "Lille OSC"
-      },
-      "awayTeam": {
-        "name": "RC Strasbourg Alsace"
-      },
-      "score": {
-        "fullTime": {
-          "home": null,
-          "away": null
-        }
-      }
-    },
-    {
       "id": 559591,
       "utcDate": "2027-01-03T16:15:00Z",
       "status": "TIMED",
@@ -986,6 +964,28 @@
       },
       "awayTeam": {
         "name": "Le Havre AC"
+      },
+      "score": {
+        "fullTime": {
+          "home": null,
+          "away": null
+        }
+      }
+    },
+    {
+      "id": 559593,
+      "utcDate": "2027-01-03T16:15:00Z",
+      "status": "TIMED",
+      "minute": null,
+      "stage": "REGULAR_SEASON",
+      "competition": {
+        "name": "Ligue 1"
+      },
+      "homeTeam": {
+        "name": "Lille OSC"
+      },
+      "awayTeam": {
+        "name": "RC Strasbourg Alsace"
       },
       "score": {
         "fullTime": {
